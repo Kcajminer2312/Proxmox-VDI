@@ -6,11 +6,11 @@ tempfile=$(mktemp)
 
 # Use dialog to create a menu for selecting a number
 #dialog --title "Select a Number" --menu "Choose A Machine To Connect To:" 100 70 30 \
-dialog --title "Choose A System Type To Connect To: ARgs: $1 $2 $3" --menu "" 1920 1080 1080 \
+dialog --title "Choose A System Type To Connect To: Args: $1 $2 $3" --menu "" 1920 1080 1080 \
 100 "Server" \
 101 "Client" \
-102 "HomeAssistant firefox " \
-103 "ProxMox firefox  " 2> "$tempfile"
+102 "HomeAssistant Firefox " \
+103 "Proxmox Firefox  " 2> "$tempfile"
 
 # Read the selected number from the temporary file
 selected_number=$(cat "$tempfile")
