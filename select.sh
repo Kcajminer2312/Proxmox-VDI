@@ -1,5 +1,5 @@
 #!/bin/bash
-python3.11 ./select-make.py $1 $2 $3
+python3 ./select-make.py $1 $2 $3
 clear
 # Create a temporary file to store the selected number
 tempfile=$(mktemp)
